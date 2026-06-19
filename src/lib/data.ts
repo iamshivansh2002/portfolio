@@ -15,7 +15,7 @@ export const site = {
   // Update this to your deployed domain (used for canonical URLs, sitemap, OG).
   url: "https://portfolio-azure-three-xidqc3wdzy.vercel.app",
   location: "Mandi, Himachal Pradesh, India",
-  email: "shivansh2633@gmail.com",
+  email: "19bcs2406@gmail.com",
   phone: "+91 8580440330",
   linkedin: "https://www.linkedin.com/in/shivansh-bhardwaj-2a624b200/",
   github: "https://github.com/iamshivansh2002",
