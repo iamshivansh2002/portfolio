@@ -13,7 +13,7 @@ export const site = {
   description:
     "Web Developer building fast, reliable web applications with HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB. B.Tech CSE graduate based in India.",
   // Update this to your deployed domain (used for canonical URLs, sitemap, OG).
-  url: "https://shivansh-bhardwaj.vercel.app",
+  url: "https://portfolio-azure-three-xidqc3wdzy.vercel.app",
   location: "Mandi, Himachal Pradesh, India",
   email: "shivansh2633@gmail.com",
   phone: "+91 8580440330",
